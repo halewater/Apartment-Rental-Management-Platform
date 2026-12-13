@@ -118,7 +118,7 @@ Refer to the `.env.example` files in the respective directories to configure you
 
 ## Accounts
 I made 4 accounts 
-Arjun arjun@gmail.com, role-tenant
-Veena veena@gmail.com, role-landlord
-Rahul rahul@gmail.com, role-landlord
-Akshay akshay@gmail.com,role-tenant 
+Arjun arjun@gmail.com role-tenant,
+Veena veena@gmail.com role-landlord,
+Rahul rahul@gmail.com role-landlord,
+Akshay akshay@gmail.com role-tenant 
