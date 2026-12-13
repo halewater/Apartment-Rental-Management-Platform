@@ -19,6 +19,11 @@ const propertySchema = new mongoose.Schema({
     min: 0,
   },
 
+  // description: {
+  //     type: String,
+  //     trim: true
+  // },
+
   landlord: {
     type: mongoose.Schema.Types.ObjectId,
     ref: "User",
@@ -30,6 +35,8 @@ const propertySchema = new mongoose.Schema({
     default: true,
   },
 });
+
+propertySchema.index({ location: 1, price: 1 });
 
 const Property = mongoose.model("Property", propertySchema);
 
